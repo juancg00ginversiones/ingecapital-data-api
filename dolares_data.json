@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T17:07:19Z",
+  "updated_at": "2026-12-02T18:05:47Z",
   "current": [
     {
       "casa": "oficial",
       "label": "Dólar Oficial",
       "compra": 1595,
       "venta": 1645.0,
-      "fechaActualizacion": "2026-12-02T14:00:00.000Z",
+      "fechaActualizacion": "2026-12-02T15:00:00.000Z",
       "variation": {
         "venta_pct": 0.92
       }
@@ -16,7 +16,7 @@
       "label": "Dólar Blue",
       "compra": 1650,
       "venta": 1670.0,
-      "fechaActualizacion": "2026-12-02T16:57:00.000Z",
+      "fechaActualizacion": "2026-12-02T17:57:00.000Z",
       "variation": {
         "venta_pct": -0.6
       }
@@ -26,7 +26,7 @@
       "label": "Dólar Tarjeta",
       "compra": 2073.5,
       "venta": 2138.5,
-      "fechaActualizacion": "2026-12-02T14:00:00.000Z",
+      "fechaActualizacion": "2026-12-02T15:00:00.000Z",
       "variation": {
         "venta_pct": 0.92
       }
@@ -34,41 +34,41 @@
     {
       "casa": "contadoconliqui",
       "label": "Dólar CCL",
-      "compra": 1742.3,
-      "venta": 1742.9,
-      "fechaActualizacion": "2026-12-02T16:57:00.000Z",
+      "compra": 1740.7,
+      "venta": 1741.2,
+      "fechaActualizacion": "2026-12-02T17:57:00.000Z",
       "variation": {
-        "venta_pct": -0.55
+        "venta_pct": -0.65
       }
     },
     {
       "casa": "bolsa",
       "label": "Dólar MEP",
-      "compra": 1651.5,
-      "venta": 1653.5,
-      "fechaActualizacion": "2026-12-02T16:57:00.000Z",
+      "compra": 1650.8,
+      "venta": 1652.3,
+      "fechaActualizacion": "2026-12-02T17:57:00.000Z",
       "variation": {
-        "venta_pct": -0.89
+        "venta_pct": -0.96
       }
     },
     {
       "casa": "mayorista",
       "label": "Dólar Mayorista",
-      "compra": 1607,
-      "venta": 1616.0,
-      "fechaActualizacion": "2026-12-02T11:48:00.000Z",
+      "compra": 1608,
+      "venta": 1617.0,
+      "fechaActualizacion": "2026-12-02T14:53:00.000Z",
       "variation": {
-        "venta_pct": 0.37
+        "venta_pct": 0.43
       }
     },
     {
       "casa": "cripto",
       "label": "Dólar Cripto",
-      "compra": 1734.87,
-      "venta": 1738.65,
-      "fechaActualizacion": "2026-12-02T16:57:00.000Z",
+      "compra": 1735.73,
+      "venta": 1739.12,
+      "fechaActualizacion": "2026-12-02T17:57:00.000Z",
       "variation": {
-        "venta_pct": -0.22
+        "venta_pct": -0.19
       }
     }
   ],
@@ -1898,6 +1898,11 @@
         "date": "2026-12-01",
         "compra": 1580.0,
         "venta": 1630.0
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1595.0,
+        "venta": 1645.0
       }
     ],
     "blue": [
@@ -3725,6 +3730,11 @@
         "date": "2026-12-01",
         "compra": 1660.0,
         "venta": 1680.0
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1650.0,
+        "venta": 1670.0
       }
     ],
     "tarjeta": [
@@ -5552,6 +5562,11 @@
         "date": "2026-12-01",
         "compra": 2054.0,
         "venta": 2119.0
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 2073.5,
+        "venta": 2138.5
       }
     ],
     "contadoconliqui": [
@@ -7379,6 +7394,11 @@
         "date": "2026-12-01",
         "compra": 1749.3,
         "venta": 1752.6
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1742.3,
+        "venta": 1742.9
       }
     ],
     "bolsa": [
@@ -9206,6 +9226,11 @@
         "date": "2026-12-01",
         "compra": 1652.3,
         "venta": 1668.4
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1651.5,
+        "venta": 1653.5
       }
     ],
     "mayorista": [
@@ -11033,6 +11058,11 @@
         "date": "2026-12-01",
         "compra": 1601.0,
         "venta": 1610.0
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1607.0,
+        "venta": 1616.0
       }
     ],
     "cripto": [
@@ -12860,6 +12890,11 @@
         "date": "2026-12-01",
         "compra": 1733.19,
         "venta": 1742.44
+      },
+      {
+        "date": "2026-12-02",
+        "compra": 1734.87,
+        "venta": 1738.65
       }
     ]
   }
