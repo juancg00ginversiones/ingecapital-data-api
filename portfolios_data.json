@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:55:55Z",
-  "fecha": "2026-12-06",
+  "updated_at": "2026-12-13T23:38:22Z",
+  "fecha": "2026-12-13",
   "metodologia": "Rendimientos históricos reales en USD via yfinance (5 años de historia). Proyección GBM con reversión a media de largo plazo: mu_final = min(0.40 × mu_histórico + 0.60 × mu_largo_plazo, 20% anual). Benchmarks: Conservador 5%, Moderado 7%, Agresivo 9%, Muy Agresivo 11%. Volatilidad calculada con ventana de 750 días de trading. Sharpe ratio con tasa libre de riesgo 4.5% (T-Bills USA).",
   "disclaimer": "Rendimientos pasados no garantizan resultados futuros. Esto es información educativa, no asesoramiento de inversión.",
   "portfolios": [
@@ -9,9 +9,9 @@
       "title": "Lo Esencial — Must Have",
       "risk": "Moderado",
       "rendimientos": {
-        "ytd": -6.49,
-        "1y": -7.16,
-        "3y": 55.61
+        "ytd": -9.3,
+        "1y": -10.73,
+        "3y": 51.28
       },
       "historial_anual": {
         "2023": 22.54,
@@ -19,90 +19,90 @@
         "2025": 22.04
       },
       "metricas": {
-        "volatilidad_anual": 19.14,
-        "sharpe_ratio": 0.69
+        "volatilidad_anual": 19.25,
+        "sharpe_ratio": 0.63
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 17.7% · mu_LP: 7% · mu_final: 11.3% · sigma_anual: 19.1%",
-        "mu_historico": 17.74,
+        "metodologia": "GBM reversión a media — mu_hist: 16.6% · mu_LP: 7% · mu_final: 10.8% · sigma_anual: 19.2%",
+        "mu_historico": 16.58,
         "mu_largo_plazo": 7.0,
-        "mu_final": 11.3,
-        "pesimista": -3.62,
-        "base": 9.7,
-        "optimista": 24.12,
+        "mu_final": 10.83,
+        "pesimista": -4.16,
+        "base": 9.16,
+        "optimista": 23.6,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -3.08,
-            "base": 0.61,
-            "optimista": 4.39
+            "pesimista": -3.14,
+            "base": 0.57,
+            "optimista": 4.36
           },
           {
             "mes": 2,
-            "pesimista": -3.83,
-            "base": 1.32,
-            "optimista": 6.76
+            "pesimista": -3.94,
+            "base": 1.24,
+            "optimista": 6.7
           },
           {
             "mes": 3,
-            "pesimista": -4.48,
-            "base": 2.1,
-            "optimista": 8.97
+            "pesimista": -4.64,
+            "base": 1.97,
+            "optimista": 8.87
           },
           {
             "mes": 4,
-            "pesimista": -4.66,
-            "base": 2.93,
-            "optimista": 10.87
+            "pesimista": -4.86,
+            "base": 2.76,
+            "optimista": 10.74
           },
           {
             "mes": 5,
-            "pesimista": -4.59,
-            "base": 3.62,
-            "optimista": 12.98
+            "pesimista": -4.83,
+            "base": 3.41,
+            "optimista": 12.81
           },
           {
             "mes": 6,
-            "pesimista": -4.54,
-            "base": 4.8,
-            "optimista": 14.81
+            "pesimista": -4.82,
+            "base": 4.54,
+            "optimista": 14.6
           },
           {
             "mes": 7,
-            "pesimista": -4.62,
-            "base": 5.44,
-            "optimista": 16.28
+            "pesimista": -4.95,
+            "base": 5.14,
+            "optimista": 16.01
           },
           {
             "mes": 8,
-            "pesimista": -4.46,
-            "base": 6.33,
-            "optimista": 17.94
+            "pesimista": -4.83,
+            "base": 5.99,
+            "optimista": 17.62
           },
           {
             "mes": 9,
-            "pesimista": -4.37,
-            "base": 7.02,
-            "optimista": 19.29
+            "pesimista": -4.78,
+            "base": 6.63,
+            "optimista": 18.93
           },
           {
             "mes": 10,
-            "pesimista": -4.3,
-            "base": 7.74,
-            "optimista": 21.25
+            "pesimista": -4.75,
+            "base": 7.3,
+            "optimista": 20.84
           },
           {
             "mes": 11,
-            "pesimista": -4.02,
-            "base": 8.75,
-            "optimista": 22.72
+            "pesimista": -4.52,
+            "base": 8.26,
+            "optimista": 22.26
           },
           {
             "mes": 12,
-            "pesimista": -3.62,
-            "base": 9.7,
-            "optimista": 24.12
+            "pesimista": -4.16,
+            "base": 9.16,
+            "optimista": 23.6
           }
         ]
       }
@@ -112,9 +112,9 @@
       "title": "Tecnología Mega Cap",
       "risk": "Moderado",
       "rendimientos": {
-        "ytd": -2.27,
-        "1y": -3.24,
-        "3y": 127.16
+        "ytd": -3.48,
+        "1y": -4.99,
+        "3y": 122.75
       },
       "historial_anual": {
         "2023": 101.46,
@@ -122,90 +122,90 @@
         "2025": 29.53
       },
       "metricas": {
-        "volatilidad_anual": 26.79,
-        "sharpe_ratio": 1.03
+        "volatilidad_anual": 26.87,
+        "sharpe_ratio": 0.99
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 32.2% · mu_LP: 7% · mu_final: 17.1% · sigma_anual: 26.8%",
-        "mu_historico": 32.18,
+        "metodologia": "GBM reversión a media — mu_hist: 31.0% · mu_LP: 7% · mu_final: 16.6% · sigma_anual: 26.9%",
+        "mu_historico": 31.02,
         "mu_largo_plazo": 7.0,
-        "mu_final": 17.07,
-        "pesimista": -4.81,
-        "base": 14.1,
-        "optimista": 35.63,
+        "mu_final": 16.61,
+        "pesimista": -5.32,
+        "base": 13.55,
+        "optimista": 35.05,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -4.27,
-            "base": 0.87,
-            "optimista": 6.21
+            "pesimista": -4.32,
+            "base": 0.83,
+            "optimista": 6.19
           },
           {
             "mes": 2,
-            "pesimista": -5.29,
-            "base": 1.89,
-            "optimista": 9.63
+            "pesimista": -5.39,
+            "base": 1.81,
+            "optimista": 9.57
           },
           {
             "mes": 3,
-            "pesimista": -6.17,
-            "base": 3.01,
-            "optimista": 12.84
+            "pesimista": -6.31,
+            "base": 2.89,
+            "optimista": 12.73
           },
           {
             "mes": 4,
-            "pesimista": -6.39,
-            "base": 4.2,
-            "optimista": 15.63
+            "pesimista": -6.57,
+            "base": 4.04,
+            "optimista": 15.48
           },
           {
             "mes": 5,
-            "pesimista": -6.28,
-            "base": 5.21,
-            "optimista": 18.75
+            "pesimista": -6.5,
+            "base": 5.0,
+            "optimista": 18.55
           },
           {
             "mes": 6,
-            "pesimista": -6.18,
-            "base": 6.9,
-            "optimista": 21.48
+            "pesimista": -6.44,
+            "base": 6.64,
+            "optimista": 21.23
           },
           {
             "mes": 7,
-            "pesimista": -6.29,
-            "base": 7.84,
-            "optimista": 23.67
+            "pesimista": -6.58,
+            "base": 7.53,
+            "optimista": 23.37
           },
           {
             "mes": 8,
-            "pesimista": -6.04,
-            "base": 9.14,
-            "optimista": 26.17
+            "pesimista": -6.38,
+            "base": 8.79,
+            "optimista": 25.82
           },
           {
             "mes": 9,
-            "pesimista": -5.9,
-            "base": 10.16,
-            "optimista": 28.24
+            "pesimista": -6.28,
+            "base": 9.76,
+            "optimista": 27.83
           },
           {
             "mes": 10,
-            "pesimista": -5.78,
-            "base": 11.22,
-            "optimista": 31.22
+            "pesimista": -6.2,
+            "base": 10.77,
+            "optimista": 30.76
           },
           {
             "mes": 11,
-            "pesimista": -5.38,
-            "base": 12.7,
-            "optimista": 33.47
+            "pesimista": -5.84,
+            "base": 12.2,
+            "optimista": 32.95
           },
           {
             "mes": 12,
-            "pesimista": -4.81,
-            "base": 14.1,
-            "optimista": 35.63
+            "pesimista": -5.32,
+            "base": 13.55,
+            "optimista": 35.05
           }
         ]
       }
@@ -215,9 +215,9 @@
       "title": "IA & Semiconductores",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": 27.5,
-        "1y": 30.27,
-        "3y": 244.26
+        "ytd": 23.39,
+        "1y": 20.93,
+        "3y": 234.1
       },
       "historial_anual": {
         "2023": 112.17,
@@ -225,90 +225,90 @@
         "2025": 72.84
       },
       "metricas": {
-        "volatilidad_anual": 43.79,
-        "sharpe_ratio": 1.11
+        "volatilidad_anual": 43.97,
+        "sharpe_ratio": 1.02
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 52.9% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 43.8%",
-        "mu_historico": 52.93,
+        "metodologia": "GBM reversión a media — mu_hist: 49.2% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 44.0%",
+        "mu_historico": 49.22,
         "mu_largo_plazo": 9.0,
         "mu_final": 20.0,
-        "pesimista": -17.87,
-        "base": 10.44,
-        "optimista": 46.51,
+        "pesimista": -18.04,
+        "base": 10.35,
+        "optimista": 46.56,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -7.78,
-            "base": 0.46,
-            "optimista": 9.29
+            "pesimista": -7.82,
+            "base": 0.45,
+            "optimista": 9.32
           },
           {
             "mes": 2,
-            "pesimista": -10.26,
-            "base": 1.13,
-            "optimista": 13.99
+            "pesimista": -10.32,
+            "base": 1.12,
+            "optimista": 14.03
           },
           {
             "mes": 3,
-            "pesimista": -12.46,
-            "base": 1.96,
-            "optimista": 18.34
+            "pesimista": -12.54,
+            "base": 1.94,
+            "optimista": 18.38
           },
           {
             "mes": 4,
-            "pesimista": -13.64,
-            "base": 2.9,
-            "optimista": 21.97
+            "pesimista": -13.73,
+            "base": 2.87,
+            "optimista": 22.02
           },
           {
             "mes": 5,
-            "pesimista": -14.31,
-            "base": 3.52,
-            "optimista": 26.17
+            "pesimista": -14.41,
+            "base": 3.48,
+            "optimista": 26.23
           },
           {
             "mes": 6,
-            "pesimista": -15.0,
-            "base": 5.23,
-            "optimista": 29.68
+            "pesimista": -15.11,
+            "base": 5.19,
+            "optimista": 29.74
           },
           {
             "mes": 7,
-            "pesimista": -15.96,
-            "base": 5.71,
-            "optimista": 32.24
+            "pesimista": -16.08,
+            "base": 5.66,
+            "optimista": 32.3
           },
           {
             "mes": 8,
-            "pesimista": -16.42,
-            "base": 6.77,
-            "optimista": 35.33
+            "pesimista": -16.55,
+            "base": 6.71,
+            "optimista": 35.39
           },
           {
             "mes": 9,
-            "pesimista": -17.02,
-            "base": 7.36,
-            "optimista": 37.63
+            "pesimista": -17.16,
+            "base": 7.29,
+            "optimista": 37.68
           },
           {
             "mes": 10,
-            "pesimista": -17.65,
-            "base": 8.0,
-            "optimista": 41.52
+            "pesimista": -17.8,
+            "base": 7.92,
+            "optimista": 41.58
           },
           {
             "mes": 11,
-            "pesimista": -17.88,
-            "base": 9.29,
-            "optimista": 44.11
+            "pesimista": -18.04,
+            "base": 9.21,
+            "optimista": 44.17
           },
           {
             "mes": 12,
-            "pesimista": -17.87,
-            "base": 10.44,
-            "optimista": 46.51
+            "pesimista": -18.04,
+            "base": 10.35,
+            "optimista": 46.56
           }
         ]
       }
@@ -318,9 +318,9 @@
       "title": "Software & Cloud",
       "risk": "Moderado",
       "rendimientos": {
-        "ytd": -24.19,
-        "1y": -24.73,
-        "3y": 147.8
+        "ytd": -26.89,
+        "1y": -29.1,
+        "3y": 177.04
       },
       "historial_anual": {
         "2023": 88.76,
@@ -328,90 +328,90 @@
         "2025": 24.02
       },
       "metricas": {
-        "volatilidad_anual": 32.91,
-        "sharpe_ratio": 0.53
+        "volatilidad_anual": 33.02,
+        "sharpe_ratio": 0.49
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 22.1% · mu_LP: 7% · mu_final: 13.0% · sigma_anual: 32.9%",
-        "mu_historico": 22.1,
+        "metodologia": "GBM reversión a media — mu_hist: 20.7% · mu_LP: 7% · mu_final: 12.5% · sigma_anual: 33.0%",
+        "mu_historico": 20.73,
         "mu_largo_plazo": 7.0,
-        "mu_final": 13.04,
-        "pesimista": -13.93,
-        "base": 7.53,
-        "optimista": 32.98,
+        "mu_final": 12.49,
+        "pesimista": -14.5,
+        "base": 6.9,
+        "optimista": 32.3,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -5.92,
-            "base": 0.33,
-            "optimista": 6.89
+            "pesimista": -5.99,
+            "base": 0.28,
+            "optimista": 6.86
           },
           {
             "mes": 2,
-            "pesimista": -7.84,
-            "base": 0.82,
-            "optimista": 10.3
+            "pesimista": -7.96,
+            "base": 0.72,
+            "optimista": 10.23
           },
           {
             "mes": 3,
-            "pesimista": -9.57,
-            "base": 1.42,
-            "optimista": 13.43
+            "pesimista": -9.74,
+            "base": 1.27,
+            "optimista": 13.31
           },
           {
             "mes": 4,
-            "pesimista": -10.5,
-            "base": 2.1,
-            "optimista": 16.02
+            "pesimista": -10.71,
+            "base": 1.9,
+            "optimista": 15.84
           },
           {
             "mes": 5,
-            "pesimista": -11.03,
-            "base": 2.55,
-            "optimista": 18.99
+            "pesimista": -11.29,
+            "base": 2.29,
+            "optimista": 18.76
           },
           {
             "mes": 6,
-            "pesimista": -11.58,
-            "base": 3.8,
-            "optimista": 21.45
+            "pesimista": -11.89,
+            "base": 3.5,
+            "optimista": 21.16
           },
           {
             "mes": 7,
-            "pesimista": -12.35,
-            "base": 4.14,
-            "optimista": 23.23
+            "pesimista": -12.71,
+            "base": 3.78,
+            "optimista": 22.88
           },
           {
             "mes": 8,
-            "pesimista": -12.73,
-            "base": 4.91,
-            "optimista": 25.36
+            "pesimista": -13.12,
+            "base": 4.5,
+            "optimista": 24.95
           },
           {
             "mes": 9,
-            "pesimista": -13.21,
-            "base": 5.32,
-            "optimista": 26.93
+            "pesimista": -13.65,
+            "base": 4.86,
+            "optimista": 26.46
           },
           {
             "mes": 10,
-            "pesimista": -13.73,
-            "base": 5.77,
-            "optimista": 29.6
+            "pesimista": -14.21,
+            "base": 5.26,
+            "optimista": 29.06
           },
           {
             "mes": 11,
-            "pesimista": -13.92,
-            "base": 6.71,
-            "optimista": 31.36
+            "pesimista": -14.44,
+            "base": 6.13,
+            "optimista": 30.75
           },
           {
             "mes": 12,
-            "pesimista": -13.93,
-            "base": 7.53,
-            "optimista": 32.98
+            "pesimista": -14.5,
+            "base": 6.9,
+            "optimista": 32.3
           }
         ]
       }
@@ -421,9 +421,9 @@
       "title": "Tecnología Disruptiva",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": 32.87,
-        "1y": 25.1,
-        "3y": 254.36
+        "ytd": 26.93,
+        "1y": 20.01,
+        "3y": 275.43
       },
       "historial_anual": {
         "2023": 79.48,
@@ -431,90 +431,90 @@
         "2025": 79.06
       },
       "metricas": {
-        "volatilidad_anual": 39.65,
-        "sharpe_ratio": 1.26
+        "volatilidad_anual": 39.8,
+        "sharpe_ratio": 1.19
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 54.4% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 39.6%",
-        "mu_historico": 54.35,
+        "metodologia": "GBM reversión a media — mu_hist: 52.1% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 39.8%",
+        "mu_historico": 52.06,
         "mu_largo_plazo": 9.0,
         "mu_final": 20.0,
-        "pesimista": -14.03,
-        "base": 12.42,
-        "optimista": 45.2,
+        "pesimista": -14.17,
+        "base": 12.35,
+        "optimista": 45.25,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -6.86,
-            "base": 0.64,
-            "optimista": 8.62
+            "pesimista": -6.9,
+            "base": 0.63,
+            "optimista": 8.65
           },
           {
             "mes": 2,
-            "pesimista": -8.92,
-            "base": 1.48,
-            "optimista": 13.1
+            "pesimista": -8.97,
+            "base": 1.47,
+            "optimista": 13.13
           },
           {
             "mes": 3,
-            "pesimista": -10.75,
-            "base": 2.47,
-            "optimista": 17.26
+            "pesimista": -10.82,
+            "base": 2.45,
+            "optimista": 17.3
           },
           {
             "mes": 4,
-            "pesimista": -11.64,
-            "base": 3.55,
-            "optimista": 20.79
+            "pesimista": -11.71,
+            "base": 3.53,
+            "optimista": 20.83
           },
           {
             "mes": 5,
-            "pesimista": -12.06,
-            "base": 4.35,
-            "optimista": 24.83
+            "pesimista": -12.14,
+            "base": 4.32,
+            "optimista": 24.88
           },
           {
             "mes": 6,
-            "pesimista": -12.5,
-            "base": 6.15,
-            "optimista": 28.26
+            "pesimista": -12.59,
+            "base": 6.12,
+            "optimista": 28.31
           },
           {
             "mes": 7,
-            "pesimista": -13.21,
-            "base": 6.83,
-            "optimista": 30.85
+            "pesimista": -13.31,
+            "base": 6.79,
+            "optimista": 30.9
           },
           {
             "mes": 8,
-            "pesimista": -13.44,
-            "base": 8.05,
-            "optimista": 33.91
+            "pesimista": -13.55,
+            "base": 8.0,
+            "optimista": 33.97
           },
           {
             "mes": 9,
-            "pesimista": -13.8,
-            "base": 8.83,
-            "optimista": 36.28
+            "pesimista": -13.92,
+            "base": 8.78,
+            "optimista": 36.33
           },
           {
             "mes": 10,
-            "pesimista": -14.21,
-            "base": 9.67,
-            "optimista": 40.08
+            "pesimista": -14.34,
+            "base": 9.61,
+            "optimista": 40.14
           },
           {
             "mes": 11,
-            "pesimista": -14.23,
-            "base": 11.1,
-            "optimista": 42.72
+            "pesimista": -14.36,
+            "base": 11.04,
+            "optimista": 42.78
           },
           {
             "mes": 12,
-            "pesimista": -14.03,
-            "base": 12.42,
-            "optimista": 45.2
+            "pesimista": -14.17,
+            "base": 12.35,
+            "optimista": 45.25
           }
         ]
       }
@@ -524,9 +524,9 @@
       "title": "Data Centers & Energía IA",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": -41.12,
-        "1y": -47.37,
-        "3y": 127.62
+        "ytd": -43.59,
+        "1y": -49.54,
+        "3y": 115.63
       },
       "historial_anual": {
         "2023": 111.97,
@@ -534,90 +534,90 @@
         "2025": 68.75
       },
       "metricas": {
-        "volatilidad_anual": 55.66,
-        "sharpe_ratio": 0.85
+        "volatilidad_anual": 55.79,
+        "sharpe_ratio": 0.81
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 51.7% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 55.7%",
-        "mu_historico": 51.65,
+        "metodologia": "GBM reversión a media — mu_hist: 49.4% · mu_LP: 9% · mu_final: 20.0% · sigma_anual: 55.8%",
+        "mu_historico": 49.44,
         "mu_largo_plazo": 9.0,
         "mu_final": 20.0,
-        "pesimista": -28.64,
-        "base": 3.98,
-        "optimista": 48.91,
+        "pesimista": -28.76,
+        "base": 3.9,
+        "optimista": 48.93,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -10.44,
-            "base": -0.15,
-            "optimista": 11.14
+            "pesimista": -10.47,
+            "base": -0.16,
+            "optimista": 11.17
           },
           {
             "mes": 2,
-            "pesimista": -14.11,
-            "base": -0.02,
-            "optimista": 16.4
+            "pesimista": -14.15,
+            "base": -0.03,
+            "optimista": 16.43
           },
           {
             "mes": 3,
-            "pesimista": -17.39,
-            "base": 0.29,
-            "optimista": 21.19
+            "pesimista": -17.44,
+            "base": 0.27,
+            "optimista": 21.22
           },
           {
             "mes": 4,
-            "pesimista": -19.38,
-            "base": 0.73,
-            "optimista": 25.03
+            "pesimista": -19.45,
+            "base": 0.7,
+            "optimista": 25.06
           },
           {
             "mes": 5,
-            "pesimista": -20.75,
-            "base": 0.76,
-            "optimista": 29.58
+            "pesimista": -20.83,
+            "base": 0.73,
+            "optimista": 29.61
           },
           {
             "mes": 6,
-            "pesimista": -22.13,
-            "base": 2.14,
-            "optimista": 33.2
+            "pesimista": -22.21,
+            "base": 2.1,
+            "optimista": 33.24
           },
           {
             "mes": 7,
-            "pesimista": -23.81,
-            "base": 1.99,
-            "optimista": 35.57
+            "pesimista": -23.9,
+            "base": 1.94,
+            "optimista": 35.6
           },
           {
             "mes": 8,
-            "pesimista": -24.88,
-            "base": 2.54,
-            "optimista": 38.59
+            "pesimista": -24.98,
+            "base": 2.49,
+            "optimista": 38.62
           },
           {
             "mes": 9,
-            "pesimista": -26.1,
-            "base": 2.51,
-            "optimista": 40.57
+            "pesimista": -26.2,
+            "base": 2.45,
+            "optimista": 40.59
           },
           {
             "mes": 10,
-            "pesimista": -27.35,
-            "base": 2.54,
-            "optimista": 44.59
+            "pesimista": -27.46,
+            "base": 2.47,
+            "optimista": 44.61
           },
           {
             "mes": 11,
-            "pesimista": -28.13,
-            "base": 3.35,
-            "optimista": 46.88
+            "pesimista": -28.24,
+            "base": 3.28,
+            "optimista": 46.91
           },
           {
             "mes": 12,
-            "pesimista": -28.64,
-            "base": 3.98,
-            "optimista": 48.91
+            "pesimista": -28.76,
+            "base": 3.9,
+            "optimista": 48.93
           }
         ]
       }
@@ -627,9 +627,9 @@
       "title": "Dividendos & Valor",
       "risk": "Conservador",
       "rendimientos": {
-        "ytd": 22.88,
-        "1y": 23.55,
-        "3y": 82.23
+        "ytd": 20.84,
+        "1y": 21.36,
+        "3y": 78.57
       },
       "historial_anual": {
         "2023": 6.37,
@@ -638,89 +638,89 @@
       },
       "metricas": {
         "volatilidad_anual": 12.83,
-        "sharpe_ratio": 1.31
+        "sharpe_ratio": 1.24
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 21.3% · mu_LP: 5% · mu_final: 11.5% · sigma_anual: 12.8%",
-        "mu_historico": 21.3,
+        "metodologia": "GBM reversión a media — mu_hist: 20.3% · mu_LP: 5% · mu_final: 11.1% · sigma_anual: 12.8%",
+        "mu_historico": 20.35,
         "mu_largo_plazo": 5.0,
-        "mu_final": 11.52,
-        "pesimista": 1.9,
-        "base": 11.13,
-        "optimista": 20.72,
+        "mu_final": 11.14,
+        "pesimista": 1.51,
+        "base": 10.71,
+        "optimista": 20.27,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -1.72,
-            "base": 0.77,
-            "optimista": 3.29
+            "pesimista": -1.75,
+            "base": 0.74,
+            "optimista": 3.26
           },
           {
             "mes": 2,
-            "pesimista": -1.88,
-            "base": 1.62,
-            "optimista": 5.24
+            "pesimista": -1.94,
+            "base": 1.55,
+            "optimista": 5.18
           },
           {
             "mes": 3,
-            "pesimista": -1.97,
-            "base": 2.51,
-            "optimista": 7.08
+            "pesimista": -2.06,
+            "base": 2.41,
+            "optimista": 6.98
           },
           {
             "mes": 4,
-            "pesimista": -1.73,
-            "base": 3.44,
-            "optimista": 8.73
+            "pesimista": -1.86,
+            "base": 3.31,
+            "optimista": 8.59
           },
           {
             "mes": 5,
-            "pesimista": -1.33,
-            "base": 4.29,
-            "optimista": 10.51
+            "pesimista": -1.48,
+            "base": 4.12,
+            "optimista": 10.34
           },
           {
             "mes": 6,
-            "pesimista": -0.93,
-            "base": 5.46,
-            "optimista": 12.12
+            "pesimista": -1.12,
+            "base": 5.26,
+            "optimista": 11.9
           },
           {
             "mes": 7,
-            "pesimista": -0.63,
-            "base": 6.28,
-            "optimista": 13.48
+            "pesimista": -0.85,
+            "base": 6.04,
+            "optimista": 13.23
           },
           {
             "mes": 8,
-            "pesimista": -0.16,
-            "base": 7.27,
-            "optimista": 14.98
+            "pesimista": -0.41,
+            "base": 7.0,
+            "optimista": 14.69
           },
           {
             "mes": 9,
-            "pesimista": 0.27,
-            "base": 8.13,
-            "optimista": 16.29
+            "pesimista": -0.01,
+            "base": 7.82,
+            "optimista": 15.96
           },
           {
             "mes": 10,
-            "pesimista": 0.69,
-            "base": 9.01,
-            "optimista": 17.99
+            "pesimista": 0.37,
+            "base": 8.66,
+            "optimista": 17.62
           },
           {
             "mes": 11,
-            "pesimista": 1.25,
-            "base": 10.09,
-            "optimista": 19.38
+            "pesimista": 0.9,
+            "base": 9.71,
+            "optimista": 18.96
           },
           {
             "mes": 12,
-            "pesimista": 1.9,
-            "base": 11.13,
-            "optimista": 20.72
+            "pesimista": 1.51,
+            "base": 10.71,
+            "optimista": 20.27
           }
         ]
       }
@@ -730,9 +730,9 @@
       "title": "Defensivo Clásico",
       "risk": "Conservador",
       "rendimientos": {
-        "ytd": 23.89,
-        "1y": 23.91,
-        "3y": 83.35
+        "ytd": 20.64,
+        "1y": 20.7,
+        "3y": 77.36
       },
       "historial_anual": {
         "2023": 15.68,
@@ -740,90 +740,90 @@
         "2025": 16.28
       },
       "metricas": {
-        "volatilidad_anual": 14.06,
-        "sharpe_ratio": 1.17
+        "volatilidad_anual": 14.05,
+        "sharpe_ratio": 1.09
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 21.0% · mu_LP: 5% · mu_final: 11.4% · sigma_anual: 14.1%",
-        "mu_historico": 20.95,
+        "metodologia": "GBM reversión a media — mu_hist: 19.8% · mu_LP: 5% · mu_final: 10.9% · sigma_anual: 14.1%",
+        "mu_historico": 19.85,
         "mu_largo_plazo": 5.0,
-        "mu_final": 11.38,
-        "pesimista": 0.73,
-        "base": 10.78,
-        "optimista": 21.3,
+        "mu_final": 10.94,
+        "pesimista": 0.29,
+        "base": 10.29,
+        "optimista": 20.76,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -1.99,
-            "base": 0.74,
-            "optimista": 3.5
+            "pesimista": -2.03,
+            "base": 0.7,
+            "optimista": 3.46
           },
           {
             "mes": 2,
-            "pesimista": -2.27,
-            "base": 1.55,
-            "optimista": 5.53
+            "pesimista": -2.34,
+            "base": 1.47,
+            "optimista": 5.45
           },
           {
             "mes": 3,
-            "pesimista": -2.48,
-            "base": 2.42,
-            "optimista": 7.43
+            "pesimista": -2.58,
+            "base": 2.3,
+            "optimista": 7.31
           },
           {
             "mes": 4,
-            "pesimista": -2.33,
-            "base": 3.32,
-            "optimista": 9.12
+            "pesimista": -2.47,
+            "base": 3.17,
+            "optimista": 8.96
           },
           {
             "mes": 5,
-            "pesimista": -2.0,
-            "base": 4.13,
-            "optimista": 10.96
+            "pesimista": -2.18,
+            "base": 3.94,
+            "optimista": 10.75
           },
           {
             "mes": 6,
-            "pesimista": -1.68,
-            "base": 5.3,
-            "optimista": 12.6
+            "pesimista": -1.89,
+            "base": 5.06,
+            "optimista": 12.35
           },
           {
             "mes": 7,
-            "pesimista": -1.46,
-            "base": 6.07,
-            "optimista": 13.98
+            "pesimista": -1.71,
+            "base": 5.8,
+            "optimista": 13.68
           },
           {
             "mes": 8,
-            "pesimista": -1.05,
-            "base": 7.04,
-            "optimista": 15.5
+            "pesimista": -1.34,
+            "base": 6.73,
+            "optimista": 15.16
           },
           {
             "mes": 9,
-            "pesimista": -0.7,
-            "base": 7.86,
-            "optimista": 16.81
+            "pesimista": -1.02,
+            "base": 7.5,
+            "optimista": 16.42
           },
           {
             "mes": 10,
-            "pesimista": -0.36,
-            "base": 8.7,
-            "optimista": 18.56
+            "pesimista": -0.72,
+            "base": 8.3,
+            "optimista": 18.12
           },
           {
             "mes": 11,
-            "pesimista": 0.14,
-            "base": 9.76,
-            "optimista": 19.95
+            "pesimista": -0.26,
+            "base": 9.32,
+            "optimista": 19.46
           },
           {
             "mes": 12,
-            "pesimista": 0.73,
-            "base": 10.78,
-            "optimista": 21.3
+            "pesimista": 0.29,
+            "base": 10.29,
+            "optimista": 20.76
           }
         ]
       }
@@ -833,9 +833,9 @@
       "title": "Salud & Farma Líderes",
       "risk": "Moderado",
       "rendimientos": {
-        "ytd": 18.63,
-        "1y": 21.72,
-        "3y": 54.55
+        "ytd": 15.5,
+        "1y": 17.1,
+        "3y": 49.71
       },
       "historial_anual": {
         "2023": 21.55,
@@ -843,90 +843,90 @@
         "2025": 9.69
       },
       "metricas": {
-        "volatilidad_anual": 19.78,
-        "sharpe_ratio": 0.46
+        "volatilidad_anual": 19.8,
+        "sharpe_ratio": 0.42
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 13.5% · mu_LP: 7% · mu_final: 9.6% · sigma_anual: 19.8%",
-        "mu_historico": 13.51,
+        "metodologia": "GBM reversión a media — mu_hist: 12.9% · mu_LP: 7% · mu_final: 9.3% · sigma_anual: 19.8%",
+        "mu_historico": 12.86,
         "mu_largo_plazo": 7.0,
-        "mu_final": 9.6,
-        "pesimista": -5.78,
-        "base": 7.71,
-        "optimista": 22.38,
+        "mu_final": 9.35,
+        "pesimista": -6.03,
+        "base": 7.43,
+        "optimista": 22.07,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -3.36,
-            "base": 0.45,
-            "optimista": 4.35
+            "pesimista": -3.38,
+            "base": 0.43,
+            "optimista": 4.33
           },
           {
             "mes": 2,
-            "pesimista": -4.3,
-            "base": 1.01,
-            "optimista": 6.62
+            "pesimista": -4.35,
+            "base": 0.96,
+            "optimista": 6.57
           },
           {
             "mes": 3,
-            "pesimista": -5.14,
-            "base": 1.63,
-            "optimista": 8.7
+            "pesimista": -5.21,
+            "base": 1.56,
+            "optimista": 8.63
           },
           {
             "mes": 4,
-            "pesimista": -5.49,
-            "base": 2.3,
-            "optimista": 10.47
+            "pesimista": -5.58,
+            "base": 2.21,
+            "optimista": 10.38
           },
           {
             "mes": 5,
-            "pesimista": -5.59,
-            "base": 2.83,
-            "optimista": 12.44
+            "pesimista": -5.7,
+            "base": 2.72,
+            "optimista": 12.33
           },
           {
             "mes": 6,
-            "pesimista": -5.7,
-            "base": 3.85,
-            "optimista": 14.13
+            "pesimista": -5.83,
+            "base": 3.71,
+            "optimista": 13.99
           },
           {
             "mes": 7,
-            "pesimista": -5.96,
-            "base": 4.31,
-            "optimista": 15.42
+            "pesimista": -6.11,
+            "base": 4.16,
+            "optimista": 15.26
           },
           {
             "mes": 8,
-            "pesimista": -5.96,
-            "base": 5.04,
-            "optimista": 16.92
+            "pesimista": -6.13,
+            "base": 4.86,
+            "optimista": 16.72
           },
           {
             "mes": 9,
-            "pesimista": -6.03,
-            "base": 5.56,
-            "optimista": 18.1
+            "pesimista": -6.22,
+            "base": 5.36,
+            "optimista": 17.88
           },
           {
             "mes": 10,
-            "pesimista": -6.13,
-            "base": 6.11,
-            "optimista": 19.89
+            "pesimista": -6.34,
+            "base": 5.88,
+            "optimista": 19.64
           },
           {
             "mes": 11,
-            "pesimista": -6.01,
-            "base": 6.94,
-            "optimista": 21.17
+            "pesimista": -6.25,
+            "base": 6.68,
+            "optimista": 20.9
           },
           {
             "mes": 12,
-            "pesimista": -5.78,
-            "base": 7.71,
-            "optimista": 22.38
+            "pesimista": -6.03,
+            "base": 7.43,
+            "optimista": 22.07
           }
         ]
       }
@@ -936,98 +936,98 @@
       "title": "Cripto Equities",
       "risk": "Muy Agresivo",
       "rendimientos": {
-        "ytd": -51.13,
-        "1y": -55.88,
+        "ytd": -52.87,
+        "1y": -57.44,
         "3y": null
       },
       "historial_anual": {
         "2025": -16.36
       },
       "metricas": {
-        "volatilidad_anual": 59.9,
-        "sharpe_ratio": -0.19
+        "volatilidad_anual": 59.95,
+        "sharpe_ratio": -0.21
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: -7.1% · mu_LP: 11% · mu_final: 3.7% · sigma_anual: 59.9%",
-        "mu_historico": -7.13,
+        "metodologia": "GBM reversión a media — mu_hist: -8.2% · mu_LP: 11% · mu_final: 3.3% · sigma_anual: 59.9%",
+        "mu_historico": -8.24,
         "mu_largo_plazo": 11.0,
-        "mu_final": 3.75,
-        "pesimista": -42.51,
-        "base": -13.8,
-        "optimista": 26.88,
+        "mu_final": 3.3,
+        "pesimista": -42.81,
+        "base": -14.21,
+        "optimista": 26.32,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -12.59,
-            "base": -1.73,
-            "optimista": 10.28
+            "pesimista": -12.63,
+            "base": -1.77,
+            "optimista": 10.25
           },
           {
             "mes": 2,
-            "pesimista": -17.75,
-            "base": -3.14,
-            "optimista": 14.08
+            "pesimista": -17.83,
+            "base": -3.22,
+            "optimista": 14.0
           },
           {
             "mes": 3,
-            "pesimista": -22.37,
-            "base": -4.35,
-            "optimista": 17.26
+            "pesimista": -22.47,
+            "base": -4.47,
+            "optimista": 17.14
           },
           {
             "mes": 4,
-            "pesimista": -25.57,
-            "base": -5.42,
-            "optimista": 19.35
+            "pesimista": -25.71,
+            "base": -5.57,
+            "optimista": 19.19
           },
           {
             "mes": 5,
-            "pesimista": -28.08,
-            "base": -6.87,
-            "optimista": 22.08
+            "pesimista": -28.24,
+            "base": -7.05,
+            "optimista": 21.87
           },
           {
             "mes": 6,
-            "pesimista": -30.54,
-            "base": -6.99,
-            "optimista": 23.78
+            "pesimista": -30.72,
+            "base": -7.21,
+            "optimista": 23.52
           },
           {
             "mes": 7,
-            "pesimista": -33.22,
-            "base": -8.6,
-            "optimista": 24.16
+            "pesimista": -33.42,
+            "base": -8.85,
+            "optimista": 23.85
           },
           {
             "mes": 8,
-            "pesimista": -35.27,
-            "base": -9.51,
-            "optimista": 25.14
+            "pesimista": -35.49,
+            "base": -9.8,
+            "optimista": 24.78
           },
           {
             "mes": 9,
-            "pesimista": -37.4,
-            "base": -10.96,
-            "optimista": 25.06
+            "pesimista": -37.64,
+            "base": -11.28,
+            "optimista": 24.65
           },
           {
             "mes": 10,
-            "pesimista": -39.5,
-            "base": -12.34,
-            "optimista": 26.89
+            "pesimista": -39.76,
+            "base": -12.69,
+            "optimista": 26.42
           },
           {
             "mes": 11,
-            "pesimista": -41.14,
-            "base": -12.99,
-            "optimista": 27.02
+            "pesimista": -41.42,
+            "base": -13.37,
+            "optimista": 26.51
           },
           {
             "mes": 12,
-            "pesimista": -42.51,
-            "base": -13.8,
-            "optimista": 26.88
+            "pesimista": -42.81,
+            "base": -14.21,
+            "optimista": 26.32
           }
         ]
       }
@@ -1037,9 +1037,9 @@
       "title": "Argentina Blue Chips",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": -39.0,
-        "1y": -38.21,
-        "3y": 42.57
+        "ytd": -38.19,
+        "1y": -35.9,
+        "3y": 47.27
       },
       "historial_anual": {
         "2023": 71.22,
@@ -1047,90 +1047,90 @@
         "2025": 7.63
       },
       "metricas": {
-        "volatilidad_anual": 47.26,
-        "sharpe_ratio": 0.43
+        "volatilidad_anual": 47.24,
+        "sharpe_ratio": 0.42
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 24.7% · mu_LP: 9% · mu_final: 15.3% · sigma_anual: 47.3%",
-        "mu_historico": 24.69,
+        "metodologia": "GBM reversión a media — mu_hist: 24.5% · mu_LP: 9% · mu_final: 15.2% · sigma_anual: 47.2%",
+        "mu_historico": 24.46,
         "mu_largo_plazo": 9.0,
-        "mu_final": 15.28,
-        "pesimista": -24.7,
-        "base": 3.66,
-        "optimista": 40.62,
+        "mu_final": 15.18,
+        "pesimista": -24.76,
+        "base": 3.57,
+        "optimista": 40.49,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -8.91,
-            "base": -0.1,
-            "optimista": 9.41
+            "pesimista": -8.92,
+            "base": -0.11,
+            "optimista": 9.4
           },
           {
             "mes": 2,
-            "pesimista": -12.07,
-            "base": 0.03,
-            "optimista": 13.82
+            "pesimista": -12.08,
+            "base": 0.02,
+            "optimista": 13.8
           },
           {
             "mes": 3,
-            "pesimista": -14.91,
-            "base": 0.32,
-            "optimista": 17.81
+            "pesimista": -14.92,
+            "base": 0.3,
+            "optimista": 17.77
           },
           {
             "mes": 4,
-            "pesimista": -16.64,
-            "base": 0.71,
-            "optimista": 21.0
+            "pesimista": -16.66,
+            "base": 0.68,
+            "optimista": 20.95
           },
           {
             "mes": 5,
-            "pesimista": -17.82,
-            "base": 0.77,
-            "optimista": 24.75
+            "pesimista": -17.85,
+            "base": 0.73,
+            "optimista": 24.7
           },
           {
             "mes": 6,
-            "pesimista": -19.02,
-            "base": 1.96,
-            "optimista": 27.74
+            "pesimista": -19.04,
+            "base": 1.91,
+            "optimista": 27.68
           },
           {
             "mes": 7,
-            "pesimista": -20.49,
-            "base": 1.85,
-            "optimista": 29.7
+            "pesimista": -20.52,
+            "base": 1.8,
+            "optimista": 29.62
           },
           {
             "mes": 8,
-            "pesimista": -21.42,
-            "base": 2.35,
-            "optimista": 32.18
+            "pesimista": -21.46,
+            "base": 2.29,
+            "optimista": 32.09
           },
           {
             "mes": 9,
-            "pesimista": -22.49,
-            "base": 2.34,
-            "optimista": 33.8
+            "pesimista": -22.53,
+            "base": 2.28,
+            "optimista": 33.71
           },
           {
             "mes": 10,
-            "pesimista": -23.58,
-            "base": 2.39,
-            "optimista": 37.08
+            "pesimista": -23.63,
+            "base": 2.32,
+            "optimista": 36.97
           },
           {
             "mes": 11,
-            "pesimista": -24.26,
-            "base": 3.1,
-            "optimista": 38.96
+            "pesimista": -24.31,
+            "base": 3.02,
+            "optimista": 38.84
           },
           {
             "mes": 12,
-            "pesimista": -24.7,
-            "base": 3.66,
-            "optimista": 40.62
+            "pesimista": -24.76,
+            "base": 3.57,
+            "optimista": 40.49
           }
         ]
       }
@@ -1140,9 +1140,9 @@
       "title": "Metales & Mineras",
       "risk": "Moderado",
       "rendimientos": {
-        "ytd": -14.47,
-        "1y": -6.38,
-        "3y": 122.94
+        "ytd": -17.3,
+        "1y": -14.22,
+        "3y": 118.51
       },
       "historial_anual": {
         "2023": 21.23,
@@ -1150,90 +1150,90 @@
         "2025": 116.59
       },
       "metricas": {
-        "volatilidad_anual": 36.8,
-        "sharpe_ratio": 0.9
+        "volatilidad_anual": 36.81,
+        "sharpe_ratio": 0.84
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 37.6% · mu_LP: 7% · mu_final: 19.2% · sigma_anual: 36.8%",
-        "mu_historico": 37.6,
+        "metodologia": "GBM reversión a media — mu_hist: 35.5% · mu_LP: 7% · mu_final: 18.4% · sigma_anual: 36.8%",
+        "mu_historico": 35.52,
         "mu_largo_plazo": 7.0,
-        "mu_final": 19.24,
-        "pesimista": -12.04,
-        "base": 12.82,
-        "optimista": 43.07,
+        "mu_final": 18.41,
+        "pesimista": -12.78,
+        "base": 11.88,
+        "optimista": 41.89,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -6.29,
-            "base": 0.69,
-            "optimista": 8.09
+            "pesimista": -6.36,
+            "base": 0.62,
+            "optimista": 8.01
           },
           {
             "mes": 2,
-            "pesimista": -8.13,
-            "base": 1.58,
-            "optimista": 12.33
+            "pesimista": -8.26,
+            "base": 1.44,
+            "optimista": 12.17
           },
           {
             "mes": 3,
-            "pesimista": -9.75,
-            "base": 2.6,
-            "optimista": 16.27
+            "pesimista": -9.94,
+            "base": 2.38,
+            "optimista": 16.04
           },
           {
             "mes": 4,
-            "pesimista": -10.49,
-            "base": 3.71,
-            "optimista": 19.64
+            "pesimista": -10.75,
+            "base": 3.42,
+            "optimista": 19.31
           },
           {
             "mes": 5,
-            "pesimista": -10.8,
-            "base": 4.56,
-            "optimista": 23.47
+            "pesimista": -11.11,
+            "base": 4.19,
+            "optimista": 23.05
           },
           {
             "mes": 6,
-            "pesimista": -11.12,
-            "base": 6.33,
-            "optimista": 26.75
+            "pesimista": -11.5,
+            "base": 5.89,
+            "optimista": 26.22
           },
           {
             "mes": 7,
-            "pesimista": -11.7,
-            "base": 7.07,
-            "optimista": 29.25
+            "pesimista": -12.14,
+            "base": 6.55,
+            "optimista": 28.63
           },
           {
             "mes": 8,
-            "pesimista": -11.83,
-            "base": 8.31,
-            "optimista": 32.19
+            "pesimista": -12.33,
+            "base": 7.71,
+            "optimista": 31.46
           },
           {
             "mes": 9,
-            "pesimista": -12.09,
-            "base": 9.15,
-            "optimista": 34.49
+            "pesimista": -12.65,
+            "base": 8.47,
+            "optimista": 33.65
           },
           {
             "mes": 10,
-            "pesimista": -12.39,
-            "base": 10.04,
-            "optimista": 38.11
+            "pesimista": -13.0,
+            "base": 9.27,
+            "optimista": 37.16
           },
           {
             "mes": 11,
-            "pesimista": -12.32,
-            "base": 11.49,
-            "optimista": 40.66
+            "pesimista": -12.99,
+            "base": 10.64,
+            "optimista": 39.59
           },
           {
             "mes": 12,
-            "pesimista": -12.04,
-            "base": 12.82,
-            "optimista": 43.07
+            "pesimista": -12.78,
+            "base": 11.88,
+            "optimista": 41.89
           }
         ]
       }
@@ -1243,9 +1243,9 @@
       "title": "Brasil Select",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": -13.17,
-        "1y": -18.73,
-        "3y": 5.09
+        "ytd": -14.52,
+        "1y": -15.7,
+        "3y": 4.62
       },
       "historial_anual": {
         "2023": 48.29,
@@ -1253,90 +1253,90 @@
         "2025": 59.21
       },
       "metricas": {
-        "volatilidad_anual": 31.68,
-        "sharpe_ratio": 0.14
+        "volatilidad_anual": 31.76,
+        "sharpe_ratio": 0.09
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 8.9% · mu_LP: 9% · mu_final: 9.0% · sigma_anual: 31.7%",
-        "mu_historico": 8.88,
+        "metodologia": "GBM reversión a media — mu_hist: 7.5% · mu_LP: 9% · mu_final: 8.4% · sigma_anual: 31.8%",
+        "mu_historico": 7.49,
         "mu_largo_plazo": 9.0,
-        "mu_final": 8.95,
-        "pesimista": -16.35,
-        "base": 3.65,
-        "optimista": 27.16,
+        "mu_final": 8.4,
+        "pesimista": -16.87,
+        "base": 3.05,
+        "optimista": 26.49,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -5.98,
-            "base": 0.03,
-            "optimista": 6.32
+            "pesimista": -6.04,
+            "base": -0.02,
+            "optimista": 6.28
           },
           {
             "mes": 2,
-            "pesimista": -8.08,
-            "base": 0.22,
-            "optimista": 9.28
+            "pesimista": -8.19,
+            "base": 0.12,
+            "optimista": 9.2
           },
           {
             "mes": 3,
-            "pesimista": -10.0,
-            "base": 0.51,
-            "optimista": 11.94
+            "pesimista": -10.15,
+            "base": 0.36,
+            "optimista": 11.81
           },
           {
             "mes": 4,
-            "pesimista": -11.14,
-            "base": 0.87,
-            "optimista": 14.08
+            "pesimista": -11.34,
+            "base": 0.67,
+            "optimista": 13.89
           },
           {
             "mes": 5,
-            "pesimista": -11.9,
-            "base": 1.01,
-            "optimista": 16.55
+            "pesimista": -12.15,
+            "base": 0.76,
+            "optimista": 16.31
           },
           {
             "mes": 6,
-            "pesimista": -12.68,
-            "base": 1.9,
-            "optimista": 18.53
+            "pesimista": -12.96,
+            "base": 1.61,
+            "optimista": 18.23
           },
           {
             "mes": 7,
-            "pesimista": -13.66,
-            "base": 1.93,
-            "optimista": 19.86
+            "pesimista": -13.98,
+            "base": 1.59,
+            "optimista": 19.51
           },
           {
             "mes": 8,
-            "pesimista": -14.26,
-            "base": 2.37,
-            "optimista": 21.52
+            "pesimista": -14.62,
+            "base": 1.97,
+            "optimista": 21.1
           },
           {
             "mes": 9,
-            "pesimista": -14.95,
-            "base": 2.46,
-            "optimista": 22.64
+            "pesimista": -15.36,
+            "base": 2.02,
+            "optimista": 22.16
           },
           {
             "mes": 10,
-            "pesimista": -15.68,
-            "base": 2.6,
-            "optimista": 24.76
+            "pesimista": -16.13,
+            "base": 2.1,
+            "optimista": 24.22
           },
           {
             "mes": 11,
-            "pesimista": -16.1,
-            "base": 3.17,
-            "optimista": 26.03
+            "pesimista": -16.59,
+            "base": 2.63,
+            "optimista": 25.42
           },
           {
             "mes": 12,
-            "pesimista": -16.35,
-            "base": 3.65,
-            "optimista": 27.16
+            "pesimista": -16.87,
+            "base": 3.05,
+            "optimista": 26.49
           }
         ]
       }
@@ -1346,9 +1346,9 @@
       "title": "LATAM & Emergentes",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": -20.81,
-        "1y": -24.91,
-        "3y": 21.87
+        "ytd": -20.89,
+        "1y": -22.43,
+        "3y": 25.25
       },
       "historial_anual": {
         "2023": 29.75,
@@ -1356,90 +1356,90 @@
         "2025": 58.53
       },
       "metricas": {
-        "volatilidad_anual": 26.48,
-        "sharpe_ratio": 0.35
+        "volatilidad_anual": 26.56,
+        "sharpe_ratio": 0.32
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 13.8% · mu_LP: 9% · mu_final: 10.9% · sigma_anual: 26.5%",
-        "mu_historico": 13.78,
+        "metodologia": "GBM reversión a media — mu_hist: 13.1% · mu_LP: 9% · mu_final: 10.6% · sigma_anual: 26.6%",
+        "mu_historico": 13.06,
         "mu_largo_plazo": 9.0,
-        "mu_final": 10.91,
-        "pesimista": -10.23,
-        "base": 7.38,
-        "optimista": 27.39,
+        "mu_final": 10.62,
+        "pesimista": -10.56,
+        "base": 7.04,
+        "optimista": 27.06,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -4.69,
-            "base": 0.37,
-            "optimista": 5.62
+            "pesimista": -4.73,
+            "base": 0.34,
+            "optimista": 5.61
           },
           {
             "mes": 2,
-            "pesimista": -6.16,
-            "base": 0.87,
-            "optimista": 8.44
+            "pesimista": -6.23,
+            "base": 0.82,
+            "optimista": 8.41
           },
           {
             "mes": 3,
-            "pesimista": -7.48,
-            "base": 1.46,
-            "optimista": 11.02
+            "pesimista": -7.58,
+            "base": 1.38,
+            "optimista": 10.97
           },
           {
             "mes": 4,
-            "pesimista": -8.15,
-            "base": 2.12,
-            "optimista": 13.18
+            "pesimista": -8.27,
+            "base": 2.01,
+            "optimista": 13.1
           },
           {
             "mes": 5,
-            "pesimista": -8.49,
-            "base": 2.59,
-            "optimista": 15.63
+            "pesimista": -8.64,
+            "base": 2.45,
+            "optimista": 15.52
           },
           {
             "mes": 6,
-            "pesimista": -8.85,
-            "base": 3.7,
-            "optimista": 17.67
+            "pesimista": -9.03,
+            "base": 3.54,
+            "optimista": 17.53
           },
           {
             "mes": 7,
-            "pesimista": -9.4,
-            "base": 4.09,
-            "optimista": 19.18
+            "pesimista": -9.6,
+            "base": 3.9,
+            "optimista": 19.01
           },
           {
             "mes": 8,
-            "pesimista": -9.61,
-            "base": 4.81,
-            "optimista": 20.97
+            "pesimista": -9.84,
+            "base": 4.6,
+            "optimista": 20.77
           },
           {
             "mes": 9,
-            "pesimista": -9.92,
-            "base": 5.26,
-            "optimista": 22.32
+            "pesimista": -10.17,
+            "base": 5.01,
+            "optimista": 22.09
           },
           {
             "mes": 10,
-            "pesimista": -10.25,
-            "base": 5.74,
-            "optimista": 24.51
+            "pesimista": -10.53,
+            "base": 5.46,
+            "optimista": 24.25
           },
           {
             "mes": 11,
-            "pesimista": -10.32,
-            "base": 6.6,
-            "optimista": 26.0
+            "pesimista": -10.63,
+            "base": 6.29,
+            "optimista": 25.71
           },
           {
             "mes": 12,
-            "pesimista": -10.23,
-            "base": 7.38,
-            "optimista": 27.39
+            "pesimista": -10.56,
+            "base": 7.04,
+            "optimista": 27.06
           }
         ]
       }
@@ -1449,9 +1449,9 @@
       "title": "China Tech & Consumer",
       "risk": "Agresivo",
       "rendimientos": {
-        "ytd": -26.35,
-        "1y": -28.33,
-        "3y": 19.39
+        "ytd": -24.22,
+        "1y": -25.57,
+        "3y": 29.02
       },
       "historial_anual": {
         "2023": 0.96,
@@ -1459,90 +1459,90 @@
         "2025": 51.8
       },
       "metricas": {
-        "volatilidad_anual": 29.97,
-        "sharpe_ratio": 0.32
+        "volatilidad_anual": 30.01,
+        "sharpe_ratio": 0.34
       },
       "proyeccion_1y": {
         "horizonte": "1 año",
-        "metodologia": "GBM reversión a media — mu_hist: 14.2% · mu_LP: 9% · mu_final: 11.1% · sigma_anual: 30.0%",
-        "mu_historico": 14.17,
+        "metodologia": "GBM reversión a media — mu_hist: 14.7% · mu_LP: 9% · mu_final: 11.3% · sigma_anual: 30.0%",
+        "mu_historico": 14.71,
         "mu_largo_plazo": 9.0,
-        "mu_final": 11.07,
-        "pesimista": -13.09,
-        "base": 6.45,
-        "optimista": 29.16,
+        "mu_final": 11.29,
+        "pesimista": -12.93,
+        "base": 6.67,
+        "optimista": 29.46,
         "fan": [
           {
             "mes": 1,
-            "pesimista": -5.44,
-            "base": 0.27,
-            "optimista": 6.22
+            "pesimista": -5.43,
+            "base": 0.28,
+            "optimista": 6.25
           },
           {
             "mes": 2,
-            "pesimista": -7.22,
-            "base": 0.68,
-            "optimista": 9.28
+            "pesimista": -7.2,
+            "base": 0.72,
+            "optimista": 9.32
           },
           {
             "mes": 3,
-            "pesimista": -8.84,
-            "base": 1.2,
-            "optimista": 12.06
+            "pesimista": -8.8,
+            "base": 1.25,
+            "optimista": 12.13
           },
           {
             "mes": 4,
-            "pesimista": -9.72,
-            "base": 1.79,
-            "optimista": 14.35
+            "pesimista": -9.67,
+            "base": 1.86,
+            "optimista": 14.45
           },
           {
             "mes": 5,
-            "pesimista": -10.24,
-            "base": 2.16,
-            "optimista": 16.98
+            "pesimista": -10.17,
+            "base": 2.25,
+            "optimista": 17.1
           },
           {
             "mes": 6,
-            "pesimista": -10.77,
-            "base": 3.26,
-            "optimista": 19.14
+            "pesimista": -10.69,
+            "base": 3.37,
+            "optimista": 19.29
           },
           {
             "mes": 7,
-            "pesimista": -11.51,
-            "base": 3.54,
-            "optimista": 20.69
+            "pesimista": -11.42,
+            "base": 3.66,
+            "optimista": 20.86
           },
           {
             "mes": 8,
-            "pesimista": -11.88,
-            "base": 4.2,
-            "optimista": 22.56
+            "pesimista": -11.78,
+            "base": 4.35,
+            "optimista": 22.75
           },
           {
             "mes": 9,
-            "pesimista": -12.35,
-            "base": 4.55,
-            "optimista": 23.92
+            "pesimista": -12.23,
+            "base": 4.71,
+            "optimista": 24.14
           },
           {
             "mes": 10,
-            "pesimista": -12.85,
-            "base": 4.92,
-            "optimista": 26.25
+            "pesimista": -12.72,
+            "base": 5.1,
+            "optimista": 26.5
           },
           {
             "mes": 11,
-            "pesimista": -13.05,
-            "base": 5.73,
-            "optimista": 27.77
+            "pesimista": -12.91,
+            "base": 5.93,
+            "optimista": 28.04
           },
           {
             "mes": 12,
-            "pesimista": -13.09,
-            "base": 6.45,
-            "optimista": 29.16
+            "pesimista": -12.93,
+            "base": 6.67,
+            "optimista": 29.46
           }
         ]
       }
