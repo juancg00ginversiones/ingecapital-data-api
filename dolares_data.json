@@ -1,89 +1,79 @@
 {
-  "updated_at": "2026-12-19T02:29:27Z",
+  "updated_at": "2026-12-21T20:22:49Z",
   "current": [
     {
       "casa": "oficial",
       "label": "Dólar Oficial",
-      "compra": 1600,
-      "venta": 1650.0,
-      "fechaActualizacion": "2026-12-18T18:50:00.000Z",
+      "compra": 1605,
+      "venta": 1655.0,
+      "fechaActualizacion": "2026-12-21T17:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.3
       }
     },
     {
       "casa": "blue",
       "label": "Dólar Blue",
-      "compra": 1670,
-      "venta": 1690.0,
-      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
+      "compra": 1685,
+      "venta": 1705.0,
+      "fechaActualizacion": "2026-12-21T20:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.89
       }
     },
     {
       "casa": "tarjeta",
       "label": "Dólar Tarjeta",
-      "compra": 2080,
-      "venta": 2145.0,
-      "fechaActualizacion": "2026-12-18T18:50:00.000Z",
+      "compra": 2086.5,
+      "venta": 2151.5,
+      "fechaActualizacion": "2026-12-21T17:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.3
       }
     },
     {
       "casa": "contadoconliqui",
       "label": "Dólar CCL",
-      "compra": 1746.3,
-      "venta": 1748.2,
-      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
+      "compra": 1757.6,
+      "venta": 1762.4,
+      "fechaActualizacion": "2026-12-21T20:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.81
       }
     },
     {
       "casa": "bolsa",
       "label": "Dólar MEP",
-      "compra": 1655.5,
-      "venta": 1661.3,
-      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
+      "compra": 1657.3,
+      "venta": 1672.6,
+      "fechaActualizacion": "2026-12-21T20:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.68
       }
     },
     {
       "casa": "mayorista",
       "label": "Dólar Mayorista",
-      "compra": 1616,
-      "venta": 1625.0,
-      "fechaActualizacion": "2026-12-18T15:31:00.000Z",
+      "compra": 1619,
+      "venta": 1628.0,
+      "fechaActualizacion": "2026-12-21T15:15:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.18
       }
     },
     {
       "casa": "cripto",
       "label": "Dólar Cripto",
-      "compra": 1740.11,
-      "venta": 1745.52,
-      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
+      "compra": 1745.85,
+      "venta": 1754.26,
+      "fechaActualizacion": "2026-12-21T20:05:00.000Z",
       "variation": {
-        "venta_pct": 0.0
+        "venta_pct": 0.32
       }
     }
   ],
   "history": {
     "oficial": [
-      {
-        "date": "2025-12-19",
-        "compra": 1425.0,
-        "venta": 1475.0
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1425.0,
-        "venta": 1475.0
-      },
       {
         "date": "2025-12-21",
         "compra": 1425.0,
@@ -1898,19 +1888,19 @@
         "date": "2026-12-18",
         "compra": 1600.0,
         "venta": 1650.0
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1600.0,
+        "venta": 1650.0
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1600.0,
+        "venta": 1650.0
       }
     ],
     "blue": [
-      {
-        "date": "2025-12-19",
-        "compra": 1465.0,
-        "venta": 1485.0
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1465.0,
-        "venta": 1485.0
-      },
       {
         "date": "2025-12-21",
         "compra": 1465.0,
@@ -3725,19 +3715,19 @@
         "date": "2026-12-18",
         "compra": 1670.0,
         "venta": 1690.0
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1670.0,
+        "venta": 1690.0
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1670.0,
+        "venta": 1690.0
       }
     ],
     "tarjeta": [
-      {
-        "date": "2025-12-19",
-        "compra": 1852.5,
-        "venta": 1917.5
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1852.5,
-        "venta": 1917.5
-      },
       {
         "date": "2025-12-21",
         "compra": 1852.5,
@@ -5552,19 +5542,19 @@
         "date": "2026-12-18",
         "compra": 2080.0,
         "venta": 2145.0
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 2080.0,
+        "venta": 2145.0
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 2080.0,
+        "venta": 2145.0
       }
     ],
     "contadoconliqui": [
-      {
-        "date": "2025-12-19",
-        "compra": 1542.8,
-        "venta": 1544.2
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1542.8,
-        "venta": 1544.2
-      },
       {
         "date": "2025-12-21",
         "compra": 1542.8,
@@ -7379,19 +7369,19 @@
         "date": "2026-12-18",
         "compra": 1746.3,
         "venta": 1748.2
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1746.3,
+        "venta": 1748.2
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1746.3,
+        "venta": 1748.2
       }
     ],
     "bolsa": [
-      {
-        "date": "2025-12-19",
-        "compra": 1499.5,
-        "venta": 1501.5
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1499.5,
-        "venta": 1501.5
-      },
       {
         "date": "2025-12-21",
         "compra": 1499.5,
@@ -9206,19 +9196,19 @@
         "date": "2026-12-18",
         "compra": 1655.5,
         "venta": 1661.3
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1655.5,
+        "venta": 1661.3
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1655.5,
+        "venta": 1661.3
       }
     ],
     "mayorista": [
-      {
-        "date": "2025-12-19",
-        "compra": 1441.0,
-        "venta": 1450.0
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1441.0,
-        "venta": 1450.0
-      },
       {
         "date": "2025-12-21",
         "compra": 1441.0,
@@ -11033,19 +11023,19 @@
         "date": "2026-12-18",
         "compra": 1616.0,
         "venta": 1625.0
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1616.0,
+        "venta": 1625.0
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1616.0,
+        "venta": 1625.0
       }
     ],
     "cripto": [
-      {
-        "date": "2025-12-19",
-        "compra": 1516.64,
-        "venta": 1537.14
-      },
-      {
-        "date": "2025-12-20",
-        "compra": 1527.35,
-        "venta": 1546.87
-      },
       {
         "date": "2025-12-21",
         "compra": 1530.8,
@@ -12860,6 +12850,16 @@
         "date": "2026-12-18",
         "compra": 1740.11,
         "venta": 1745.52
+      },
+      {
+        "date": "2026-12-19",
+        "compra": 1743.1,
+        "venta": 1747.91
+      },
+      {
+        "date": "2026-12-20",
+        "compra": 1745.06,
+        "venta": 1748.64
       }
     ]
   }
