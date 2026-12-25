@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-24T23:51:01.584767",
+  "as_of": "2026-12-25T01:11:02.933521",
   "sectors": {
     "etfs_mercado_usa": [
       {
         "ticker": "SPY",
-        "price": 740.23,
+        "price": 734.44,
         "daily_change_pct": 0.79,
         "indicators": {
           "rsi14": {
-            "value": 57.49
+            "value": 55.13
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -23,11 +23,11 @@
       },
       {
         "ticker": "QQQ",
-        "price": 680.84,
-        "daily_change_pct": 0.53,
+        "price": 677.26,
+        "daily_change_pct": 1.21,
         "indicators": {
           "rsi14": {
-            "value": 56.88
+            "value": 55.8
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -42,11 +42,11 @@
       },
       {
         "ticker": "DIA",
-        "price": 504.53,
-        "daily_change_pct": 0.87,
+        "price": 500.17,
+        "daily_change_pct": 0.61,
         "indicators": {
           "rsi14": {
-            "value": 54.28
+            "value": 50.9
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -61,17 +61,17 @@
       },
       {
         "ticker": "IWM",
-        "price": 268.07,
-        "daily_change_pct": 0.49,
+        "price": 266.77,
+        "daily_change_pct": 0.45,
         "indicators": {
           "rsi14": {
-            "value": 50.15
+            "value": 48.32
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -82,17 +82,17 @@
     "mega_tecnologia": [
       {
         "ticker": "AAPL",
-        "price": 345.67,
-        "daily_change_pct": 0.95,
+        "price": 342.43,
+        "daily_change_pct": 0.26,
         "indicators": {
           "rsi14": {
-            "value": 53.08
+            "value": 49.88
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "above"
@@ -101,11 +101,11 @@
       },
       {
         "ticker": "MSFT",
-        "price": 466.63,
-        "daily_change_pct": 1.4,
+        "price": 460.21,
+        "daily_change_pct": 0.28,
         "indicators": {
           "rsi14": {
-            "value": 49.79
+            "value": 46.77
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -120,11 +120,11 @@
       },
       {
         "ticker": "GOOGL",
-        "price": 292.91,
-        "daily_change_pct": 1.21,
+        "price": 289.42,
+        "daily_change_pct": -0.17,
         "indicators": {
           "rsi14": {
-            "value": 56.02
+            "value": 53.69
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -139,11 +139,11 @@
       },
       {
         "ticker": "AMZN",
-        "price": 274.21,
-        "daily_change_pct": 0.35,
+        "price": 273.24,
+        "daily_change_pct": 0.15,
         "indicators": {
           "rsi14": {
-            "value": 63.69
+            "value": 63.03
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -158,11 +158,11 @@
       },
       {
         "ticker": "META",
-        "price": 736.89,
-        "daily_change_pct": 0.91,
+        "price": 730.22,
+        "daily_change_pct": -0.25,
         "indicators": {
           "rsi14": {
-            "value": 68.75
+            "value": 67.57
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -177,11 +177,11 @@
       },
       {
         "ticker": "NVDA",
-        "price": 141.83,
-        "daily_change_pct": 0.72,
+        "price": 140.81,
+        "daily_change_pct": 4.36,
         "indicators": {
           "rsi14": {
-            "value": 47.44
+            "value": 46.73
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -196,11 +196,11 @@
       },
       {
         "ticker": "TSLA",
-        "price": 393.52,
-        "daily_change_pct": -0.13,
+        "price": 394.02,
+        "daily_change_pct": 0.47,
         "indicators": {
           "rsi14": {
-            "value": 55.27
+            "value": 55.52
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -215,11 +215,11 @@
       },
       {
         "ticker": "NFLX",
-        "price": 65.59,
-        "daily_change_pct": 1.3,
+        "price": 64.75,
+        "daily_change_pct": 2.45,
         "indicators": {
           "rsi14": {
-            "value": 64.21
+            "value": 62.03
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -236,11 +236,11 @@
     "adrs_argentina": [
       {
         "ticker": "YPF",
-        "price": 37.77,
-        "daily_change_pct": 0.48,
+        "price": 37.59,
+        "daily_change_pct": -2.87,
         "indicators": {
           "rsi14": {
-            "value": 57.13
+            "value": 56.48
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -255,11 +255,11 @@
       },
       {
         "ticker": "GGAL",
-        "price": 31.96,
-        "daily_change_pct": -0.34,
+        "price": 32.07,
+        "daily_change_pct": -1.38,
         "indicators": {
           "rsi14": {
-            "value": 61.69
+            "value": 62.42
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -274,8 +274,122 @@
       },
       {
         "ticker": "BMA",
-        "price": 59.65,
-        "daily_change_pct": -0.38,
+        "price": 59.88,
+        "daily_change_pct": -1.53,
+        "indicators": {
+          "rsi14": {
+            "value": 60.95
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "SUPV",
+        "price": 5.61,
+        "daily_change_pct": -3.44,
+        "indicators": {
+          "rsi14": {
+            "value": 55.17
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "PAM",
+        "price": 72.33,
+        "daily_change_pct": -0.86,
+        "indicators": {
+          "rsi14": {
+            "value": 67.35
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "CEPU",
+        "price": 12.54,
+        "daily_change_pct": 0.72,
+        "indicators": {
+          "rsi14": {
+            "value": 71.07
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "EDN",
+        "price": 14.95,
+        "daily_change_pct": -3.55,
+        "indicators": {
+          "rsi14": {
+            "value": 57.5
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "TGS",
+        "price": 24.15,
+        "daily_change_pct": -1.87,
+        "indicators": {
+          "rsi14": {
+            "value": 66.07
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo alcista"
+          },
+          "sma21": {
+            "status": "above"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "LOMA",
+        "price": 9.73,
+        "daily_change_pct": -0.51,
         "indicators": {
           "rsi14": {
             "value": 60.04
@@ -292,126 +406,12 @@
         }
       },
       {
-        "ticker": "SUPV",
-        "price": 5.53,
-        "daily_change_pct": -1.43,
-        "indicators": {
-          "rsi14": {
-            "value": 53.28
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
-        "ticker": "PAM",
-        "price": 72.55,
-        "daily_change_pct": 0.3,
-        "indicators": {
-          "rsi14": {
-            "value": 67.8
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
-        "ticker": "CEPU",
-        "price": 12.39,
-        "daily_change_pct": -1.2,
-        "indicators": {
-          "rsi14": {
-            "value": 67.8
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
-        "ticker": "EDN",
-        "price": 14.94,
-        "daily_change_pct": -0.07,
-        "indicators": {
-          "rsi14": {
-            "value": 57.4
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
-        "ticker": "TGS",
-        "price": 24.2,
-        "daily_change_pct": 0.21,
-        "indicators": {
-          "rsi14": {
-            "value": 66.35
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
-        "ticker": "LOMA",
-        "price": 9.75,
-        "daily_change_pct": 0.21,
-        "indicators": {
-          "rsi14": {
-            "value": 60.41
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "above"
-          },
-          "sma200": {
-            "status": "below"
-          }
-        }
-      },
-      {
         "ticker": "IRS",
-        "price": 11.92,
-        "daily_change_pct": -0.17,
+        "price": 11.94,
+        "daily_change_pct": 3.11,
         "indicators": {
           "rsi14": {
-            "value": 53.14
+            "value": 53.53
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -428,11 +428,11 @@
     "cripto": [
       {
         "ticker": "IBIT",
-        "price": 28.1,
-        "daily_change_pct": 5.36,
+        "price": 26.67,
+        "daily_change_pct": 0.3,
         "indicators": {
           "rsi14": {
-            "value": 41.52
+            "value": 34.28
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -447,17 +447,17 @@
       },
       {
         "ticker": "ETHA",
-        "price": 35.56,
-        "daily_change_pct": 3.34,
+        "price": 34.41,
+        "daily_change_pct": -0.15,
         "indicators": {
           "rsi14": {
-            "value": 46.02
+            "value": 41.54
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -466,17 +466,17 @@
       },
       {
         "ticker": "COIN",
-        "price": 101.72,
-        "daily_change_pct": 3.55,
+        "price": 98.23,
+        "daily_change_pct": 1.18,
         "indicators": {
           "rsi14": {
-            "value": 46.36
+            "value": 42.81
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -485,11 +485,11 @@
       },
       {
         "ticker": "MSTR",
-        "price": 65.9,
-        "daily_change_pct": 7.31,
+        "price": 61.41,
+        "daily_change_pct": -0.16,
         "indicators": {
           "rsi14": {
-            "value": 40.73
+            "value": 35.04
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -504,11 +504,11 @@
       },
       {
         "ticker": "RIOT",
-        "price": 17.63,
-        "daily_change_pct": -1.01,
+        "price": 17.81,
+        "daily_change_pct": 3.31,
         "indicators": {
           "rsi14": {
-            "value": 50.83
+            "value": 51.75
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -523,11 +523,11 @@
       },
       {
         "ticker": "MARA",
-        "price": 4.9,
-        "daily_change_pct": 2.73,
+        "price": 4.77,
+        "daily_change_pct": 4.84,
         "indicators": {
           "rsi14": {
-            "value": 44.26
+            "value": 42.51
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -542,11 +542,11 @@
       },
       {
         "ticker": "HUT",
-        "price": 58.9,
-        "daily_change_pct": 0.43,
+        "price": 58.65,
+        "daily_change_pct": 2.79,
         "indicators": {
           "rsi14": {
-            "value": 49.83
+            "value": 49.54
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -563,11 +563,11 @@
     "brasil": [
       {
         "ticker": "EWZ",
-        "price": 30.32,
-        "daily_change_pct": 0.3,
+        "price": 30.23,
+        "daily_change_pct": 0.97,
         "indicators": {
           "rsi14": {
-            "value": 50.03
+            "value": 49.3
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -582,11 +582,11 @@
       },
       {
         "ticker": "NU",
-        "price": 13.41,
-        "daily_change_pct": 1.28,
+        "price": 13.24,
+        "daily_change_pct": 0.91,
         "indicators": {
           "rsi14": {
-            "value": 59.84
+            "value": 58.03
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -601,11 +601,11 @@
       },
       {
         "ticker": "BBD",
-        "price": 2.52,
-        "daily_change_pct": 0.8,
+        "price": 2.5,
+        "daily_change_pct": 0.81,
         "indicators": {
           "rsi14": {
-            "value": 49.21
+            "value": 47.99
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -620,11 +620,11 @@
       },
       {
         "ticker": "XP",
-        "price": 16.78,
-        "daily_change_pct": 0.96,
+        "price": 16.62,
+        "daily_change_pct": 2.91,
         "indicators": {
           "rsi14": {
-            "value": 57.92
+            "value": 56.85
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -639,11 +639,11 @@
       },
       {
         "ticker": "VALE",
-        "price": 9.71,
-        "daily_change_pct": -0.21,
+        "price": 9.73,
+        "daily_change_pct": 0.41,
         "indicators": {
           "rsi14": {
-            "value": 39.55
+            "value": 39.91
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -658,11 +658,11 @@
       },
       {
         "ticker": "PBR",
-        "price": 16.38,
-        "daily_change_pct": 0.18,
+        "price": 16.35,
+        "daily_change_pct": 1.18,
         "indicators": {
           "rsi14": {
-            "value": 51.94
+            "value": 51.57
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -677,17 +677,17 @@
       },
       {
         "ticker": "ITUB",
-        "price": 6.97,
-        "daily_change_pct": 0.43,
+        "price": 6.94,
+        "daily_change_pct": 1.31,
         "indicators": {
           "rsi14": {
-            "value": 48.84
+            "value": 48.02
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -717,11 +717,11 @@
     "china": [
       {
         "ticker": "FXI",
-        "price": 31.77,
-        "daily_change_pct": 0.79,
+        "price": 31.52,
+        "daily_change_pct": 1.03,
         "indicators": {
           "rsi14": {
-            "value": 58.06
+            "value": 55.09
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -736,11 +736,11 @@
       },
       {
         "ticker": "BABA",
-        "price": 85.29,
-        "daily_change_pct": 0.2,
+        "price": 85.12,
+        "daily_change_pct": 0.56,
         "indicators": {
           "rsi14": {
-            "value": 42.65
+            "value": 42.09
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -755,11 +755,11 @@
       },
       {
         "ticker": "JD",
-        "price": 27.32,
-        "daily_change_pct": 1.34,
+        "price": 26.96,
+        "daily_change_pct": 0.41,
         "indicators": {
           "rsi14": {
-            "value": 58.09
+            "value": 55.09
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -774,11 +774,11 @@
       },
       {
         "ticker": "NIO",
-        "price": 2.66,
-        "daily_change_pct": 1.14,
+        "price": 2.63,
+        "daily_change_pct": -4.36,
         "indicators": {
           "rsi14": {
-            "value": 48.37
+            "value": 47.07
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -793,11 +793,11 @@
       },
       {
         "ticker": "XPEV",
-        "price": 9.63,
-        "daily_change_pct": 1.69,
+        "price": 9.47,
+        "daily_change_pct": -4.34,
         "indicators": {
           "rsi14": {
-            "value": 56.21
+            "value": 54.54
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -812,11 +812,11 @@
       },
       {
         "ticker": "BIDU",
-        "price": 63.41,
-        "daily_change_pct": 0.91,
+        "price": 62.84,
+        "daily_change_pct": -0.48,
         "indicators": {
           "rsi14": {
-            "value": 42.78
+            "value": 40.85
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -831,14 +831,14 @@
       },
       {
         "ticker": "PDD",
-        "price": 90.13,
-        "daily_change_pct": 0.28,
+        "price": 89.88,
+        "daily_change_pct": 0.62,
         "indicators": {
           "rsi14": {
-            "value": 59.57
+            "value": 59.06
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -850,11 +850,11 @@
       },
       {
         "ticker": "NTES",
-        "price": 112.54,
-        "daily_change_pct": 1.66,
+        "price": 110.7,
+        "daily_change_pct": 1.95,
         "indicators": {
           "rsi14": {
-            "value": 57.88
+            "value": 54.1
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -871,11 +871,11 @@
     "tecnologia_usa": [
       {
         "ticker": "ADBE",
-        "price": 209.3,
-        "daily_change_pct": 2.07,
+        "price": 205.06,
+        "daily_change_pct": -0.4,
         "indicators": {
           "rsi14": {
-            "value": 43.89
+            "value": 39.09
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -890,11 +890,11 @@
       },
       {
         "ticker": "ORCL",
-        "price": 120.04,
-        "daily_change_pct": 1.88,
+        "price": 117.82,
+        "daily_change_pct": -0.2,
         "indicators": {
           "rsi14": {
-            "value": 58.16
+            "value": 56.11
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -909,14 +909,14 @@
       },
       {
         "ticker": "CRM",
-        "price": 156.67,
-        "daily_change_pct": 1.87,
+        "price": 153.8,
+        "daily_change_pct": -0.58,
         "indicators": {
           "rsi14": {
-            "value": 27.42
+            "value": 22.6
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "below"
@@ -928,11 +928,11 @@
       },
       {
         "ticker": "AMD",
-        "price": 481.1,
-        "daily_change_pct": -1.34,
+        "price": 487.62,
+        "daily_change_pct": 2.52,
         "indicators": {
           "rsi14": {
-            "value": 51.97
+            "value": 53.11
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -947,11 +947,11 @@
       },
       {
         "ticker": "INTC",
-        "price": 57.07,
-        "daily_change_pct": -1.6,
+        "price": 58.0,
+        "daily_change_pct": 1.99,
         "indicators": {
           "rsi14": {
-            "value": 46.44
+            "value": 47.81
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -966,11 +966,11 @@
       },
       {
         "ticker": "AVGO",
-        "price": 398.38,
-        "daily_change_pct": -0.32,
+        "price": 399.65,
+        "daily_change_pct": 2.75,
         "indicators": {
           "rsi14": {
-            "value": 66.44
+            "value": 67.04
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -985,11 +985,11 @@
       },
       {
         "ticker": "CSCO",
-        "price": 133.23,
-        "daily_change_pct": 1.63,
+        "price": 131.09,
+        "daily_change_pct": 0.36,
         "indicators": {
           "rsi14": {
-            "value": 76.48
+            "value": 74.9
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1004,11 +1004,11 @@
       },
       {
         "ticker": "NOW",
-        "price": 80.26,
-        "daily_change_pct": 2.79,
+        "price": 78.08,
+        "daily_change_pct": -1.04,
         "indicators": {
           "rsi14": {
-            "value": 37.34
+            "value": 32.14
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1025,17 +1025,17 @@
     "finanzas_usa": [
       {
         "ticker": "JPM",
-        "price": 311.5,
-        "daily_change_pct": 0.81,
+        "price": 308.99,
+        "daily_change_pct": 0.48,
         "indicators": {
           "rsi14": {
-            "value": 48.66
+            "value": 45.93
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -1044,11 +1044,11 @@
       },
       {
         "ticker": "BAC",
-        "price": 47.45,
-        "daily_change_pct": 1.19,
+        "price": 46.89,
+        "daily_change_pct": 0.77,
         "indicators": {
           "rsi14": {
-            "value": 51.88
+            "value": 47.76
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1063,11 +1063,11 @@
       },
       {
         "ticker": "WFC",
-        "price": 79.84,
-        "daily_change_pct": 0.54,
+        "price": 79.41,
+        "daily_change_pct": 1.42,
         "indicators": {
           "rsi14": {
-            "value": 52.55
+            "value": 50.97
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1082,11 +1082,11 @@
       },
       {
         "ticker": "GS",
-        "price": 819.19,
-        "daily_change_pct": 0.44,
+        "price": 815.61,
+        "daily_change_pct": 0.51,
         "indicators": {
           "rsi14": {
-            "value": 48.5
+            "value": 47.38
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1101,11 +1101,11 @@
       },
       {
         "ticker": "MS",
-        "price": 168.66,
-        "daily_change_pct": 0.56,
+        "price": 167.72,
+        "daily_change_pct": 0.26,
         "indicators": {
           "rsi14": {
-            "value": 47.19
+            "value": 45.56
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1120,11 +1120,11 @@
       },
       {
         "ticker": "V",
-        "price": 447.41,
-        "daily_change_pct": 1.51,
+        "price": 440.76,
+        "daily_change_pct": 0.46,
         "indicators": {
           "rsi14": {
-            "value": 66.64
+            "value": 62.81
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1139,14 +1139,14 @@
       },
       {
         "ticker": "MA",
-        "price": 685.49,
-        "daily_change_pct": 1.8,
+        "price": 673.37,
+        "daily_change_pct": 0.52,
         "indicators": {
           "rsi14": {
-            "value": 65.23
+            "value": 60.35
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -1158,11 +1158,11 @@
       },
       {
         "ticker": "BRK-B",
-        "price": 587.84,
-        "daily_change_pct": 0.41,
+        "price": 585.42,
+        "daily_change_pct": 0.21,
         "indicators": {
           "rsi14": {
-            "value": 64.18
+            "value": 62.7
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1179,11 +1179,11 @@
     "consumo_usa": [
       {
         "ticker": "WMT",
-        "price": 124.71,
-        "daily_change_pct": 1.1,
+        "price": 123.35,
+        "daily_change_pct": 0.33,
         "indicators": {
           "rsi14": {
-            "value": 52.86
+            "value": 48.43
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1198,11 +1198,11 @@
       },
       {
         "ticker": "KO",
-        "price": 94.07,
-        "daily_change_pct": 0.51,
+        "price": 93.59,
+        "daily_change_pct": 0.33,
         "indicators": {
           "rsi14": {
-            "value": 48.5
+            "value": 45.63
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1217,11 +1217,11 @@
       },
       {
         "ticker": "PEP",
-        "price": 141.93,
-        "daily_change_pct": 1.6,
+        "price": 139.7,
+        "daily_change_pct": 0.35,
         "indicators": {
           "rsi14": {
-            "value": 58.82
+            "value": 54.33
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1236,11 +1236,11 @@
       },
       {
         "ticker": "PG",
-        "price": 176.49,
-        "daily_change_pct": 0.78,
+        "price": 175.13,
+        "daily_change_pct": 0.68,
         "indicators": {
           "rsi14": {
-            "value": 63.37
+            "value": 60.25
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1255,11 +1255,11 @@
       },
       {
         "ticker": "COST",
-        "price": 1051.81,
-        "daily_change_pct": 0.5,
+        "price": 1046.57,
+        "daily_change_pct": -0.11,
         "indicators": {
           "rsi14": {
-            "value": 51.49
+            "value": 49.72
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1274,11 +1274,11 @@
       },
       {
         "ticker": "MCD",
-        "price": 287.03,
-        "daily_change_pct": 0.77,
+        "price": 284.84,
+        "daily_change_pct": 0.33,
         "indicators": {
           "rsi14": {
-            "value": 62.83
+            "value": 60.25
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1293,11 +1293,11 @@
       },
       {
         "ticker": "NKE",
-        "price": 33.29,
-        "daily_change_pct": 0.85,
+        "price": 33.01,
+        "daily_change_pct": 1.2,
         "indicators": {
           "rsi14": {
-            "value": 43.79
+            "value": 42.11
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1312,17 +1312,17 @@
       },
       {
         "ticker": "SBUX",
-        "price": 106.66,
-        "daily_change_pct": 1.2,
+        "price": 105.4,
+        "daily_change_pct": 0.65,
         "indicators": {
           "rsi14": {
-            "value": 53.73
+            "value": 50.58
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "above"
@@ -1333,11 +1333,11 @@
     "energia": [
       {
         "ticker": "XOM",
-        "price": 160.16,
-        "daily_change_pct": 0.62,
+        "price": 159.18,
+        "daily_change_pct": 0.32,
         "indicators": {
           "rsi14": {
-            "value": 52.24
+            "value": 50.59
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1352,11 +1352,11 @@
       },
       {
         "ticker": "CVX",
-        "price": 209.73,
-        "daily_change_pct": 0.59,
+        "price": 208.5,
+        "daily_change_pct": 0.1,
         "indicators": {
           "rsi14": {
-            "value": 53.77
+            "value": 52.18
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1371,17 +1371,17 @@
       },
       {
         "ticker": "SLB",
-        "price": 47.03,
-        "daily_change_pct": 1.4,
+        "price": 46.38,
+        "daily_change_pct": 0.24,
         "indicators": {
           "rsi14": {
-            "value": 51.39
+            "value": 48.7
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -1390,11 +1390,11 @@
       },
       {
         "ticker": "COP",
-        "price": 136.24,
-        "daily_change_pct": 0.64,
+        "price": 135.37,
+        "daily_change_pct": 0.1,
         "indicators": {
           "rsi14": {
-            "value": 54.7
+            "value": 53.24
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1409,11 +1409,11 @@
       },
       {
         "ticker": "EOG",
-        "price": 147.72,
-        "daily_change_pct": 0.92,
+        "price": 146.37,
+        "daily_change_pct": -0.01,
         "indicators": {
           "rsi14": {
-            "value": 52.79
+            "value": 50.51
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1428,17 +1428,17 @@
       },
       {
         "ticker": "OXY",
-        "price": 52.54,
-        "daily_change_pct": 1.17,
+        "price": 51.93,
+        "daily_change_pct": -0.84,
         "indicators": {
           "rsi14": {
-            "value": 48.3
+            "value": 45.46
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -1447,30 +1447,30 @@
       },
       {
         "ticker": "BP",
-        "price": 43.45,
-        "daily_change_pct": 0.98,
+        "price": 43.03,
+        "daily_change_pct": -0.76,
         "indicators": {
           "rsi14": {
-            "value": 50.68
+            "value": 48.16
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
-            "status": "above"
+            "status": "below"
           }
         }
       },
       {
         "ticker": "PSX",
-        "price": 252.81,
-        "daily_change_pct": 0.42,
+        "price": 251.76,
+        "daily_change_pct": 0.18,
         "indicators": {
           "rsi14": {
-            "value": 55.25
+            "value": 54.28
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1487,11 +1487,11 @@
     "salud": [
       {
         "ticker": "JNJ",
-        "price": 257.76,
-        "daily_change_pct": 0.62,
+        "price": 256.17,
+        "daily_change_pct": 0.69,
         "indicators": {
           "rsi14": {
-            "value": 43.15
+            "value": 40.24
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1506,11 +1506,11 @@
       },
       {
         "ticker": "LLY",
-        "price": 1349.81,
-        "daily_change_pct": 1.55,
+        "price": 1329.23,
+        "daily_change_pct": 0.57,
         "indicators": {
           "rsi14": {
-            "value": 48.16
+            "value": 42.4
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1525,17 +1525,17 @@
       },
       {
         "ticker": "UNH",
-        "price": 350.35,
-        "daily_change_pct": 1.17,
+        "price": 346.31,
+        "daily_change_pct": 0.64,
         "indicators": {
           "rsi14": {
-            "value": 46.39
+            "value": 42.99
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "below"
@@ -1544,14 +1544,14 @@
       },
       {
         "ticker": "ABBV",
-        "price": 292.62,
-        "daily_change_pct": 0.65,
+        "price": 290.74,
+        "daily_change_pct": 0.89,
         "indicators": {
           "rsi14": {
-            "value": 56.91
+            "value": 54.42
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -1563,30 +1563,11 @@
       },
       {
         "ticker": "MRK",
-        "price": 138.86,
-        "daily_change_pct": 0.71,
+        "price": 137.88,
+        "daily_change_pct": 1.24,
         "indicators": {
           "rsi14": {
-            "value": 49.13
-          },
-          "macd": {
-            "diagnostic": "MACD: sesgo alcista"
-          },
-          "sma21": {
-            "status": "below"
-          },
-          "sma200": {
-            "status": "above"
-          }
-        }
-      },
-      {
-        "ticker": "PFE",
-        "price": 26.71,
-        "daily_change_pct": 0.98,
-        "indicators": {
-          "rsi14": {
-            "value": 41.92
+            "value": 46.75
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1600,12 +1581,31 @@
         }
       },
       {
-        "ticker": "TMO",
-        "price": 728.27,
-        "daily_change_pct": 1.18,
+        "ticker": "PFE",
+        "price": 26.45,
+        "daily_change_pct": 0.69,
         "indicators": {
           "rsi14": {
-            "value": 61.62
+            "value": 38.74
+          },
+          "macd": {
+            "diagnostic": "MACD: sesgo bajista"
+          },
+          "sma21": {
+            "status": "below"
+          },
+          "sma200": {
+            "status": "below"
+          }
+        }
+      },
+      {
+        "ticker": "TMO",
+        "price": 719.78,
+        "daily_change_pct": 0.24,
+        "indicators": {
+          "rsi14": {
+            "value": 59.06
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1620,11 +1620,11 @@
       },
       {
         "ticker": "DHR",
-        "price": 239.49,
-        "daily_change_pct": 1.2,
+        "price": 236.64,
+        "daily_change_pct": -0.16,
         "indicators": {
           "rsi14": {
-            "value": 61.44
+            "value": 58.59
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1641,11 +1641,11 @@
     "industriales": [
       {
         "ticker": "CAT",
-        "price": 588.78,
-        "daily_change_pct": 0.41,
+        "price": 586.4,
+        "daily_change_pct": 2.1,
         "indicators": {
           "rsi14": {
-            "value": 53.77
+            "value": 53.11
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1660,17 +1660,17 @@
       },
       {
         "ticker": "DE",
-        "price": 641.24,
-        "daily_change_pct": 0.5,
+        "price": 638.08,
+        "daily_change_pct": 1.16,
         "indicators": {
           "rsi14": {
-            "value": 50.91
+            "value": 49.69
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
-            "status": "above"
+            "status": "below"
           },
           "sma200": {
             "status": "above"
@@ -1679,11 +1679,11 @@
       },
       {
         "ticker": "BA",
-        "price": 162.22,
-        "daily_change_pct": 0.64,
+        "price": 161.19,
+        "daily_change_pct": 0.11,
         "indicators": {
           "rsi14": {
-            "value": 48.73
+            "value": 47.13
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1698,11 +1698,11 @@
       },
       {
         "ticker": "GE",
-        "price": 360.12,
-        "daily_change_pct": 1.14,
+        "price": 356.07,
+        "daily_change_pct": 2.35,
         "indicators": {
           "rsi14": {
-            "value": 63.57
+            "value": 61.94
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1717,14 +1717,14 @@
       },
       {
         "ticker": "HON",
-        "price": 234.48,
-        "daily_change_pct": 1.15,
+        "price": 231.82,
+        "daily_change_pct": 1.18,
         "indicators": {
           "rsi14": {
-            "value": 59.23
+            "value": 56.76
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -1736,14 +1736,14 @@
       },
       {
         "ticker": "UPS",
-        "price": 115.13,
-        "daily_change_pct": 1.01,
+        "price": 113.98,
+        "daily_change_pct": 0.7,
         "indicators": {
           "rsi14": {
-            "value": 60.82
+            "value": 58.43
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -1755,11 +1755,11 @@
       },
       {
         "ticker": "FDX",
-        "price": 311.5,
-        "daily_change_pct": 0.67,
+        "price": 309.44,
+        "daily_change_pct": 1.26,
         "indicators": {
           "rsi14": {
-            "value": 54.72
+            "value": 52.86
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1774,14 +1774,14 @@
       },
       {
         "ticker": "LMT",
-        "price": 624.79,
-        "daily_change_pct": 0.68,
+        "price": 620.56,
+        "daily_change_pct": 0.95,
         "indicators": {
           "rsi14": {
-            "value": 60.25
+            "value": 58.76
           },
           "macd": {
-            "diagnostic": "MACD: sesgo alcista"
+            "diagnostic": "MACD: sesgo bajista"
           },
           "sma21": {
             "status": "above"
@@ -1795,11 +1795,11 @@
     "commodities": [
       {
         "ticker": "GLD",
-        "price": 332.44,
-        "daily_change_pct": 0.34,
+        "price": 331.31,
+        "daily_change_pct": 0.49,
         "indicators": {
           "rsi14": {
-            "value": 42.54
+            "value": 41.44
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1814,11 +1814,11 @@
       },
       {
         "ticker": "SLV",
-        "price": 38.3,
-        "daily_change_pct": 1.16,
+        "price": 37.86,
+        "daily_change_pct": 1.18,
         "indicators": {
           "rsi14": {
-            "value": 41.94
+            "value": 39.89
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1835,11 +1835,11 @@
     "mineras": [
       {
         "ticker": "GOLD",
-        "price": 38.5,
-        "daily_change_pct": 1.53,
+        "price": 37.92,
+        "daily_change_pct": 1.12,
         "indicators": {
           "rsi14": {
-            "value": 49.87
+            "value": 46.71
           },
           "macd": {
             "diagnostic": "MACD: sesgo bajista"
@@ -1854,11 +1854,11 @@
       },
       {
         "ticker": "PAAS",
-        "price": 33.92,
-        "daily_change_pct": 0.09,
+        "price": 33.89,
+        "daily_change_pct": 1.65,
         "indicators": {
           "rsi14": {
-            "value": 43.41
+            "value": 43.22
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1873,11 +1873,11 @@
       },
       {
         "ticker": "HMY",
-        "price": 14.72,
-        "daily_change_pct": 0.82,
+        "price": 14.6,
+        "daily_change_pct": 1.6,
         "indicators": {
           "rsi14": {
-            "value": 51.17
+            "value": 49.89
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1893,7 +1893,7 @@
       {
         "ticker": "CDE",
         "price": 12.45,
-        "daily_change_pct": 0.0,
+        "daily_change_pct": 1.88,
         "indicators": {
           "rsi14": {
             "value": 44.86
@@ -1911,11 +1911,11 @@
       },
       {
         "ticker": "KGC",
-        "price": 18.76,
-        "daily_change_pct": 0.54,
+        "price": 18.66,
+        "daily_change_pct": 1.3,
         "indicators": {
           "rsi14": {
-            "value": 44.59
+            "value": 43.53
           },
           "macd": {
             "diagnostic": "MACD: sesgo alcista"
@@ -1930,5 +1930,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T23:51:25Z"
+  "updated_at": "2026-12-25T01:11:21Z"
 }
